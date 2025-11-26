@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
@@ -12,6 +13,9 @@ build/
 *.iws
 *.iml
 *.ipr
+=======
+### IntelliJ IDEA ###
+>>>>>>> 47212b2b5b817d526343c6e8fd893e28cdbb25ea
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/

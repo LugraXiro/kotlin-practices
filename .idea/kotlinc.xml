@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+<<<<<<< HEAD
   <component name="KotlinJpsPluginSettings">
     <option name="version" value="2.2.10" />
+=======
+  <component name="Kotlin2JvmCompilerArguments">
+    <option name="jvmTarget" value="1.8" />
+  </component>
+  <component name="KotlinCommonCompilerArguments">
+    <option name="apiVersion" value="2.2" />
+    <option name="languageVersion" value="2.2" />
+>>>>>>> 47212b2b5b817d526343c6e8fd893e28cdbb25ea
   </component>
 </project>
